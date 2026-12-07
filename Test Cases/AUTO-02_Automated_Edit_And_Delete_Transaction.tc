@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR-02 / AUTO-02: Mengubah nominal transaksi Makanan dari Rp15.000 menjadi Rp20.000, memverifikasi total menjadi Rp30.000, lalu menghapus transaksi Transportasi Rp10.000 dan memverifikasi total kembali ke Rp20.000. PIC: Rani.</description>
+   <name>AUTO-02_Automated_Edit_And_Delete_Transaction</name>
+   <tag>AUTO-02,Regression,Rani</tag>
+   <comment></comment>
+   <testCaseGuid>30000002-0000-4000-8000-000000000002</testCaseGuid>
+</TestCaseEntity>

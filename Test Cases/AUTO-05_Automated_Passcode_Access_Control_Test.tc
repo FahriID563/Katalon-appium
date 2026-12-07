@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR-05 / AUTO-05: Membuka ulang aplikasi saat Passcode (1234) aktif, melakukan 3 percobaan PIN salah (0000, 1111, 9999), dan memverifikasi layar kunci tetap tampil serta dashboard tidak dapat diakses. PIC: Rajen.</description>
+   <name>AUTO-05_Automated_Passcode_Access_Control_Test</name>
+   <tag>AUTO-05,Regression,Security,Rajen</tag>
+   <comment></comment>
+   <testCaseGuid>30000005-0000-4000-8000-000000000005</testCaseGuid>
+</TestCaseEntity>

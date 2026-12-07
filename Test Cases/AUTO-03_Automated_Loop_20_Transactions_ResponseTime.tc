@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR-03 / AUTO-03: Membaca 20 baris data transaksi dari Data_20_Transaksi_AUTO03.csv secara data-driven loop, mencatat waktu simpan tiap transaksi (&lt; 2000 ms), dan memverifikasi total akumulasi Rp443.000 tanpa crash. PIC: Rajen.</description>
+   <name>AUTO-03_Automated_Loop_20_Transactions_ResponseTime</name>
+   <tag>AUTO-03,Regression,Performance,Rajen</tag>
+   <comment></comment>
+   <testCaseGuid>30000003-0000-4000-8000-000000000003</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Default Execution Profile untuk UKPL Money Manager Kelompok 3</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Package ID aplikasi Money Manager Expense &amp; Budget</description>
+      <initValue>'com.realbyteapps.moneymanagerfree'</initValue>
+      <name>APP_PACKAGE</name>
+      <protected>false</protected>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Timeout default (detik) untuk menunggu elemen UI mobile</description>
+      <initValue>10</initValue>
+      <name>DEFAULT_TIMEOUT</name>
+      <protected>false</protected>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Folder output tangkapan layar dan log bukti pengujian</description>
+      <initValue>'Evidence'</initValue>
+      <name>EVIDENCE_DIR</name>
+      <protected>false</protected>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Passcode valid untuk skenario AUTO-05 (aktifkan manual di pengaturan Money Manager sebelum tes)</description>
+      <initValue>'1234'</initValue>
+      <name>VALID_PASSCODE</name>
+      <protected>false</protected>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>
